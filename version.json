@@ -1,6 +1,6 @@
 {
- "versionCode": 134,
- "versionName": "2.18",
+ "versionCode": 135,
+ "versionName": "2.19",
  "apk": "https://raw.githubusercontent.com/safi-mazraati/safi-mazraati/main/safi-mazraati-latest.apk",
- "notes": "فحص التحديث بقى شغّال: التطبيق يعرفك أول ما تنزل نسخة جديدة."
+ "notes": "التطبيق بقى بيفتح على طول: شاشة الترحيب بقت أسرع (أقل من نص ثانية)."
 }
