@@ -1,6 +1,6 @@
 {
- "versionCode": 138,
- "versionName": "2.22",
+ "versionCode": 139,
+ "versionName": "2.23",
  "apk": "https://raw.githubusercontent.com/safi-mazraati/safi-mazraati/main/safi-mazraati-latest.apk",
- "notes": "التجربة بقت أسبوع، وأكواد التفعيل بمُدد (يوم، ٣ أيام، أسبوع، شهر، سنة، مدى الحياة)، وصفحة التفعيل فيها بيانات صاحب التطبيق."
+ "notes": "بند «عن التطبيق» في الإعدادات بقى مفتوح على طول، وباقي البنود مطوية."
 }
