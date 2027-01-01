@@ -1,6 +1,6 @@
 {
- "versionCode": 136,
- "versionName": "2.20",
+ "versionCode": 137,
+ "versionName": "2.21",
  "apk": "https://raw.githubusercontent.com/safi-mazraati/safi-mazraati/main/safi-mazraati-latest.apk",
- "notes": "الإعدادات بقت قوائم: كل قسم مقفول ويفتح بالضغط عليه، والألوان أول قسم."
+ "notes": "الإعدادات بقت قوائم مقفولة تفتح بالضغط، والتاجر الجديد بيتكتب اسمه على طول في شيت النقلة."
 }
