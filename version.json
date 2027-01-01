@@ -1,6 +1,6 @@
 {
- "versionCode": 135,
- "versionName": "2.19",
+ "versionCode": 136,
+ "versionName": "2.20",
  "apk": "https://raw.githubusercontent.com/safi-mazraati/safi-mazraati/main/safi-mazraati-latest.apk",
- "notes": "التطبيق بقى بيفتح على طول: شاشة الترحيب بقت أسرع (أقل من نص ثانية)."
+ "notes": "الإعدادات بقت قوائم: كل قسم مقفول ويفتح بالضغط عليه، والألوان أول قسم."
 }
