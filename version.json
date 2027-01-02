@@ -1,6 +1,6 @@
 {
- "versionCode": 139,
- "versionName": "2.23",
+ "versionCode": 141,
+ "versionName": "2.25",
  "apk": "https://raw.githubusercontent.com/safi-mazraati/safi-mazraati/main/safi-mazraati-latest.apk",
- "notes": "بند «عن التطبيق» في الإعدادات بقى مفتوح على طول، وباقي البنود مطوية."
+ "notes": "سطر الإجمالي في جداول الوزن بيوضّح عدد الطرود، والأرقام والفاصلة العشرية بقوا في مكانهم الصح."
 }
